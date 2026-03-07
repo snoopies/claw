@@ -1,0 +1,5 @@
+{
+  "name": "Root Environment",
+  "remoteUser": "root", 
+  "postStartCommand": "bash .devcontainer/startup.sh"
+}
